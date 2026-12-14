@@ -1,0 +1,1 @@
+Download IBM Telco Customer Churn CSV and upload it through the application Data upload page.
